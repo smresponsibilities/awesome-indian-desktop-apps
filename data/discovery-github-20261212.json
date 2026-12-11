@@ -1,0 +1,2545 @@
+{
+  "date": "2026-12-12",
+  "method": "GitHub repository search; results are unqualified and may include false positives. Profile results restricted to matching owner/repository name. Maintainer repositories excluded. Duplicates within this batch collapsed; reconcile with other queues before publication.",
+  "queries": [
+    {
+      "query": "India in:readme topic:desktop-app",
+      "returned": 100
+    },
+    {
+      "query": "India in:readme topic:electron",
+      "returned": 100
+    },
+    {
+      "query": "India in:readme topic:tauri",
+      "returned": 64
+    }
+  ],
+  "unique_leads": 226,
+  "records": [
+    {
+      "url": "https://github.com/0yk0/one_man_shop",
+      "repository": "0yk0/one_man_shop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/1634594707/investment-steward",
+      "repository": "1634594707/investment-steward",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/177911-juling/Juling-Harness",
+      "repository": "177911-juling/Juling-Harness",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/9u3u3/Raven",
+      "repository": "9u3u3/Raven",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abinauv/coffer",
+      "repository": "abinauv/coffer",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Adib23704/Tuya-Smart-Taskbar",
+      "repository": "Adib23704/Tuya-Smart-Taskbar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AdityaJainDXB/NotchApples",
+      "repository": "AdityaJainDXB/NotchApples",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ahmetcaglayan/masthead",
+      "repository": "ahmetcaglayan/masthead",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ajithakdev/claude-desktop-rpm",
+      "repository": "ajithakdev/claude-desktop-rpm",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AkshatShetty101/Hack-squad-AICS",
+      "repository": "AkshatShetty101/Hack-squad-AICS",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "dev",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/alenissacsam-2/dislocation_bps",
+      "repository": "alenissacsam-2/dislocation_bps",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/amogh-hub/depthwizard",
+      "repository": "amogh-hub/depthwizard",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/andrenv14/chess-assistant",
+      "repository": "andrenv14/chess-assistant",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anmolrk/VIKA",
+      "repository": "anmolrk/VIKA",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AnupamKhurana/india-news-aggregator",
+      "repository": "AnupamKhurana/india-news-aggregator",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Apoorva2209/janvaani-cyberguard-india",
+      "repository": "Apoorva2209/janvaani-cyberguard-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aravindmanoj143/ichthyometrics-releases",
+      "repository": "aravindmanoj143/ichthyometrics-releases",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/arhamkhnz/tenderlayer",
+      "repository": "arhamkhnz/tenderlayer",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Arickaji/GetBhavCopy",
+      "repository": "Arickaji/GetBhavCopy",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/arkokoley/saadhn",
+      "repository": "arkokoley/saadhn",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Arnav-Dugad/nexus-remote-play",
+      "repository": "Arnav-Dugad/nexus-remote-play",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ArrnB/passport-photo-studio",
+      "repository": "ArrnB/passport-photo-studio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Ashutosh-Vijay/design-studio",
+      "repository": "Ashutosh-Vijay/design-studio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ashwinsingh2007/sanchay",
+      "repository": "ashwinsingh2007/sanchay",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aswanthwuhan/pharmareader",
+      "repository": "aswanthwuhan/pharmareader",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/axpdev-lab/aeroftp",
+      "repository": "axpdev-lab/aeroftp",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bagdeabhishek/debabufy",
+      "repository": "bagdeabhishek/debabufy",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/barun-saha/drive-sonar",
+      "repository": "barun-saha/drive-sonar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bhadreshpsavani/ArogyaDesk",
+      "repository": "bhadreshpsavani/ArogyaDesk",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/BhimaHelavar/solocopy",
+      "repository": "BhimaHelavar/solocopy",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/billalanaveenreddy/new-fetch-wordwide",
+      "repository": "billalanaveenreddy/new-fetch-wordwide",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bloomsynth/latte-books",
+      "repository": "bloomsynth/latte-books",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bradleybond512/worldmonitor-macos-backup",
+      "repository": "bradleybond512/worldmonitor-macos-backup",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/brentengelbrecht/world-clock",
+      "repository": "brentengelbrecht/world-clock",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/brittytino/Wiper",
+      "repository": "brittytino/Wiper",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bvenkatesulu909/bharath-bank-of-india",
+      "repository": "bvenkatesulu909/bharath-bank-of-india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/careanuva-maker/SARVI-AI",
+      "repository": "careanuva-maker/SARVI-AI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/cdsaa79/whatsdesk-multi",
+      "repository": "cdsaa79/whatsdesk-multi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/charles2ke/Open-Trading",
+      "repository": "charles2ke/Open-Trading",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ComplyEaze/bridge",
+      "repository": "ComplyEaze/bridge",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/crackinterviewaiin/App",
+      "repository": "crackinterviewaiin/App",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/CrewMate-Flight-Sim/CrewMateA350",
+      "repository": "CrewMate-Flight-Sim/CrewMateA350",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/CRIZA-LABS/crizavoise",
+      "repository": "CRIZA-LABS/crizavoise",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/D3MON999/AdHush",
+      "repository": "D3MON999/AdHush",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/daeisbae/HealthQuest-nwHacks",
+      "repository": "daeisbae/HealthQuest-nwHacks",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DagerottDev/SimulatorApiFlow",
+      "repository": "DagerottDev/SimulatorApiFlow",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/DavyVan/YouzimuCC-electron",
+      "repository": "DavyVan/YouzimuCC-electron",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ddivyanshsharmaa/typing-speed-overlay",
+      "repository": "ddivyanshsharmaa/typing-speed-overlay",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ddv1982/suno-prompting",
+      "repository": "ddv1982/suno-prompting",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/deathlegionteamlk/LiyoBoard",
+      "repository": "deathlegionteamlk/LiyoBoard",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Deepender25/Edge-Drop",
+      "repository": "Deepender25/Edge-Drop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dotabdullah/gym-management-system",
+      "repository": "dotabdullah/gym-management-system",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dr-week/fast-framework",
+      "repository": "dr-week/fast-framework",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ElvanParthasarathy/Nammil",
+      "repository": "ElvanParthasarathy/Nammil",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/eminenceintellitech/eminency",
+      "repository": "eminenceintellitech/eminency",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/fangs26/sri-bharathi-manager",
+      "repository": "fangs26/sri-bharathi-manager",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/feritzcan2/AutoJob",
+      "repository": "feritzcan2/AutoJob",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/FiftyWeedMan/pharmacy-pos",
+      "repository": "FiftyWeedMan/pharmacy-pos",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/FlowShift-in/IRIS-GO",
+      "repository": "FlowShift-in/IRIS-GO",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Flywithdhiraj/fwd-bharat-marketdesk",
+      "repository": "Flywithdhiraj/fwd-bharat-marketdesk",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/FreeOpenSourcePOS/FloCafe",
+      "repository": "FreeOpenSourcePOS/FloCafe",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ganguydhrubo/Sahkarmi-old",
+      "repository": "ganguydhrubo/Sahkarmi-old",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/godscreator/whiteboard-electron-app",
+      "repository": "godscreator/whiteboard-electron-app",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Gourav2609/lipik",
+      "repository": "Gourav2609/lipik",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Hafsa2N/Achievement-tracker",
+      "repository": "Hafsa2N/Achievement-tracker",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hamsajaisal/accessible-blackboard",
+      "repository": "hamsajaisal/accessible-blackboard",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hamvu3ini/VU3INI-CommMate",
+      "repository": "hamvu3ini/VU3INI-CommMate",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/happythakur4-beep/bhashasetu-",
+      "repository": "happythakur4-beep/bhashasetu-",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/harsh-pandhe/ChronoTrack",
+      "repository": "harsh-pandhe/ChronoTrack",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/haskhan433-tech/DispatchIQ",
+      "repository": "haskhan433-tech/DispatchIQ",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hearthewild/farm-stories",
+      "repository": "hearthewild/farm-stories",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hemanthkbasali/PROJECT-Unheard",
+      "repository": "hemanthkbasali/PROJECT-Unheard",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hetpatel4902/Proctor",
+      "repository": "hetpatel4902/Proctor",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hihipy/dialogorithm",
+      "repository": "hihipy/dialogorithm",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Hitesh070/ISRO-Orbit-Watch",
+      "repository": "Hitesh070/ISRO-Orbit-Watch",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ibrahimcreator/Real-Time-Blockchain-Tracker",
+      "repository": "ibrahimcreator/Real-Time-Blockchain-Tracker",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ice-009/kingside",
+      "repository": "ice-009/kingside",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/imbikramsaha/openpos",
+      "repository": "imbikramsaha/openpos",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jagnaampictures/kathana",
+      "repository": "jagnaampictures/kathana",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jangidpranshu1989-create/cairn",
+      "repository": "jangidpranshu1989-create/cairn",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jasonzacmusic/nsm-flow",
+      "repository": "jasonzacmusic/nsm-flow",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jatinjalpeshshah/jatinjalpeshshah",
+      "repository": "jatinjalpeshshah/jatinjalpeshshah",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jayaswinjay-web/jay-pos",
+      "repository": "jayaswinjay-web/jay-pos",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jintu-das/blockbuster",
+      "repository": "jintu-das/blockbuster",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/JKS-sys/cup-15-Oct-2026",
+      "repository": "JKS-sys/cup-15-Oct-2026",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Jobin-S/BroSnap-AI",
+      "repository": "Jobin-S/BroSnap-AI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Joepvt/RTI",
+      "repository": "Joepvt/RTI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/JohnM2809/YouScribe",
+      "repository": "JohnM2809/YouScribe",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/joker7866/kishore-social-studio",
+      "repository": "joker7866/kishore-social-studio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Juhilhere/Yukti",
+      "repository": "Juhilhere/Yukti",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/keptaduona/wickline",
+      "repository": "keptaduona/wickline",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/khataos/khataos",
+      "repository": "khataos/khataos",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Krishna105-ui/location-predictor",
+      "repository": "Krishna105-ui/location-predictor",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Krishna105-ui/news-intel",
+      "repository": "Krishna105-ui/news-intel",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/krnitish-shiv/Vyomara",
+      "repository": "krnitish-shiv/Vyomara",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Kukyos/Lancist",
+      "repository": "Kukyos/Lancist",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/lofingoindia/filehop",
+      "repository": "lofingoindia/filehop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/luckyandeee/scrapeforge",
+      "repository": "luckyandeee/scrapeforge",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/M-SRIKAR-VARDHAN/MAX-Desktop-Companion",
+      "repository": "M-SRIKAR-VARDHAN/MAX-Desktop-Companion",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/madhukumarmuniraj-ui/SweetyAI",
+      "repository": "madhukumarmuniraj-ui/SweetyAI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Maher-Bhatt/KALKI",
+      "repository": "Maher-Bhatt/KALKI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mgoyal98/quanto-professionals",
+      "repository": "mgoyal98/quanto-professionals",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/minianon/clackboard-releases",
+      "repository": "minianon/clackboard-releases",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mkdsrt10/cora-ai-meeting-notes",
+      "repository": "mkdsrt10/cora-ai-meeting-notes",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MkSingh431/India-Elections-Results-Analysis_PowerBI-SQL",
+      "repository": "MkSingh431/India-Elections-Results-Analysis_PowerBI-SQL",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mohitbhatt-du/iLoveDastavez",
+      "repository": "mohitbhatt-du/iLoveDastavez",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mr-vishal-singh01/OIML-NAWI-METROLOGY-TESTER-R-76",
+      "repository": "mr-vishal-singh01/OIML-NAWI-METROLOGY-TESTER-R-76",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mrbusy1/passport-photo-maker",
+      "repository": "mrbusy1/passport-photo-maker",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mtch3n/sonar",
+      "repository": "mtch3n/sonar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mumbaicatalyst/business-records-desk",
+      "repository": "mumbaicatalyst/business-records-desk",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mundkaofficepc-rgb/Transport-Bahi-Releases",
+      "repository": "mundkaofficepc-rgb/Transport-Bahi-Releases",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/munna7862/Power",
+      "repository": "munna7862/Power",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MusayevDoniyor/monopoly-game",
+      "repository": "MusayevDoniyor/monopoly-game",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/musterhq/muster-code",
+      "repository": "musterhq/muster-code",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/N-45div/huddle",
+      "repository": "N-45div/huddle",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/namish123chandra-prog/stock-reader",
+      "repository": "namish123chandra-prog/stock-reader",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NandiVardhan2007/GLOOM",
+      "repository": "NandiVardhan2007/GLOOM",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nanobiolog/wargames",
+      "repository": "nanobiolog/wargames",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/narotechindia-code/atonix",
+      "repository": "narotechindia-code/atonix",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/neelsworld/aw-pdf-editor",
+      "repository": "neelsworld/aw-pdf-editor",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/neosubhamoy/neodlp",
+      "repository": "neosubhamoy/neodlp",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nfh-trust-labs/opencred",
+      "repository": "nfh-trust-labs/opencred",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nikhilchandhra/DateCalculator",
+      "repository": "nikhilchandhra/DateCalculator",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/niladri-1/Obsidian-Clone",
+      "repository": "niladri-1/Obsidian-Clone",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/niladri-1/Postman-Clone",
+      "repository": "niladri-1/Postman-Clone",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nimbarkparam/Voxmelt-releases",
+      "repository": "nimbarkparam/Voxmelt-releases",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/official-imvoiid/V18-Your-Secure-Verifier",
+      "repository": "official-imvoiid/V18-Your-Secure-Verifier",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/omanishay-cyber/perch",
+      "repository": "omanishay-cyber/perch",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Omkarkele2006/RD-Pilot",
+      "repository": "Omkarkele2006/RD-Pilot",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/openwickhq/OpenWick",
+      "repository": "openwickhq/OpenWick",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/OrdinaryDev-in/personal-tracker",
+      "repository": "OrdinaryDev-in/personal-tracker",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/p4inz-code/Crossport",
+      "repository": "p4inz-code/Crossport",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/p4inz-code/kanvaz",
+      "repository": "p4inz-code/kanvaz",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/p4inz-code/kanvaz-mini",
+      "repository": "p4inz-code/kanvaz-mini",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/p4inz-code/nexus-desktop",
+      "repository": "p4inz-code/nexus-desktop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/p4inz-code/TextRepairo",
+      "repository": "p4inz-code/TextRepairo",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pickywawa/cyberstream",
+      "repository": "pickywawa/cyberstream",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pk2010-ux/SkoreAI",
+      "repository": "pk2010-ux/SkoreAI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Posnic/POS",
+      "repository": "Posnic/POS",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "develop",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pranav6266/temple-software",
+      "repository": "pranav6266/temple-software",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prasadsince1999/RETROSPEED",
+      "repository": "prasadsince1999/RETROSPEED",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pratikgpt/autumn",
+      "repository": "pratikgpt/autumn",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prem7verma21-code/vault-zero",
+      "repository": "prem7verma21-code/vault-zero",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Premkumar0000/Stella-windows",
+      "repository": "Premkumar0000/Stella-windows",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pritam-malakar/skinnyvideo",
+      "repository": "pritam-malakar/skinnyvideo",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prithvi1236/redactor",
+      "repository": "prithvi1236/redactor",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Pronojit2001/geodemia-gis",
+      "repository": "Pronojit2001/geodemia-gis",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prPMDev/redactabit",
+      "repository": "prPMDev/redactabit",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pryndor/mailwave",
+      "repository": "pryndor/mailwave",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pulkitmundra/pulkitmundra",
+      "repository": "pulkitmundra/pulkitmundra",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/QuacksOnWelfare/DedSecCCTV",
+      "repository": "QuacksOnWelfare/DedSecCCTV",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rahuldk1105/trackmysign",
+      "repository": "rahuldk1105/trackmysign",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajendra7169/blazify-desktop",
+      "repository": "rajendra7169/blazify-desktop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rfranca777/FreeNameConvention",
+      "repository": "rfranca777/FreeNameConvention",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RoboIOTers/openwitsml",
+      "repository": "RoboIOTers/openwitsml",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rohitthink/freefile",
+      "repository": "rohitthink/freefile",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RVMXL/DocGen",
+      "repository": "RVMXL/DocGen",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sabyasachi-Seal/Python-Assistant",
+      "repository": "Sabyasachi-Seal/Python-Assistant",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": true,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sahil-shaik-007/applypilot",
+      "repository": "sahil-shaik-007/applypilot",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SaiKireeti2905/KreekBooks",
+      "repository": "SaiKireeti2905/KreekBooks",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "develop",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sanjays2402/slab",
+      "repository": "Sanjays2402/slab",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sarthakpranesh/react-native-everywhere",
+      "repository": "sarthakpranesh/react-native-everywhere",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/saurabh-vyas-ce/gallery",
+      "repository": "saurabh-vyas-ce/gallery",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sayantandbd/ptexteditor",
+      "repository": "sayantandbd/ptexteditor",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shahtijani/TimeRight",
+      "repository": "shahtijani/TimeRight",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shanir01/SocialControl",
+      "repository": "shanir01/SocialControl",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/share2abhishek/nexus",
+      "repository": "share2abhishek/nexus",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/share2abhishek/Printpool",
+      "repository": "share2abhishek/Printpool",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shaurya-GitH/Alfred-OS",
+      "repository": "Shaurya-GitH/Alfred-OS",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ShAuRyA-Noodle/NyayaSetu-Offline-Multilingual-AI",
+      "repository": "ShAuRyA-Noodle/NyayaSetu-Offline-Multilingual-AI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sheelam-Sunnyth/Student-Management-System-Java",
+      "repository": "Sheelam-Sunnyth/Student-Management-System-Java",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shivawwww/deskcharm-app",
+      "repository": "shivawwww/deskcharm-app",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shockwave199129/Hearth",
+      "repository": "shockwave199129/Hearth",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shoggi211/novipra-desktop",
+      "repository": "shoggi211/novipra-desktop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shriomverma100/FALCON",
+      "repository": "shriomverma100/FALCON",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shubham-dube/ORVYN",
+      "repository": "shubham-dube/ORVYN",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SiddharthSeng/AttendGuard",
+      "repository": "SiddharthSeng/AttendGuard",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sjkncs/worldmonitor",
+      "repository": "sjkncs/worldmonitor",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/smartjaganrao/lucky-dangle-hybrid",
+      "repository": "smartjaganrao/lucky-dangle-hybrid",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SMRUTIRANJAN30/vestnil",
+      "repository": "SMRUTIRANJAN30/vestnil",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/socrtwo/annes-pen",
+      "repository": "socrtwo/annes-pen",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sonubiswal/Weather-Forecasting",
+      "repository": "sonubiswal/Weather-Forecasting",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sounitkarttikaydetha-code/naughty-or-not",
+      "repository": "sounitkarttikaydetha-code/naughty-or-not",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/spamsch/xplane-virtual-atc",
+      "repository": "spamsch/xplane-virtual-atc",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Srijan-Sengupta/Paint-India-Simple",
+      "repository": "Srijan-Sengupta/Paint-India-Simple",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SrikanthVemulapally/ai-native-boilerplate",
+      "repository": "SrikanthVemulapally/ai-native-boilerplate",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/srivarsan007/PensionSure",
+      "repository": "srivarsan007/PensionSure",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Steltic/steltic_hub_india",
+      "repository": "Steltic/steltic_hub_india",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/stimexpabs/components-finder",
+      "repository": "stimexpabs/components-finder",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/striderzz/JobQuest.AI",
+      "repository": "striderzz/JobQuest.AI",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sumitaich1998/google-maps-fps",
+      "repository": "sumitaich1998/google-maps-fps",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/swamimishra/wally",
+      "repository": "swamimishra/wally",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/taksha17/kite",
+      "repository": "taksha17/kite",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/taraksh01/wisper",
+      "repository": "taraksh01/wisper",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tarunabhdutta/calm-path",
+      "repository": "tarunabhdutta/calm-path",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tharun-ship-it/perpetual-calendar-interactive-explorer",
+      "repository": "tharun-ship-it/perpetual-calendar-interactive-explorer",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Thejesh-k463/VYUHA-LOG",
+      "repository": "Thejesh-k463/VYUHA-LOG",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thesanatanai/calendar",
+      "repository": "thesanatanai/calendar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/TheStoicSpirit/SpeedPingur",
+      "repository": "TheStoicSpirit/SpeedPingur",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/twesterapp/twester",
+      "repository": "twesterapp/twester",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/udeshvirk/cricket07-desktop",
+      "repository": "udeshvirk/cricket07-desktop",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/udhaybhat00/copycat",
+      "repository": "udhaybhat00/copycat",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/unnataisolutions-wq/unnat-eduos",
+      "repository": "unnataisolutions-wq/unnat-eduos",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/unnataisolutions-wq/unnat-erp",
+      "repository": "unnataisolutions-wq/unnat-erp",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/unpaid-npc/AetherSim",
+      "repository": "unpaid-npc/AetherSim",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vachaspathi-suresh/chitti-ai-calendar",
+      "repository": "vachaspathi-suresh/chitti-ai-calendar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/varunk47/Applyocalypse",
+      "repository": "varunk47/Applyocalypse",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Vasishta03/EconoVisionAi",
+      "repository": "Vasishta03/EconoVisionAi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vishal-1211/dailyorbit",
+      "repository": "vishal-1211/dailyorbit",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Vishwajeetsrk/JARVIS-AI-OS",
+      "repository": "Vishwajeetsrk/JARVIS-AI-OS",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vocso-com/workbase",
+      "repository": "vocso-com/workbase",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/voiceflowdev/voiceflow",
+      "repository": "voiceflowdev/voiceflow",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/whoashish115/virtual-assistant",
+      "repository": "whoashish115/virtual-assistant",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/workaholicdevelopers/proctly",
+      "repository": "workaholicdevelopers/proctly",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yethikrishna/Palaka-lite",
+      "repository": "yethikrishna/Palaka-lite",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Yupcha/hr-tools",
+      "repository": "Yupcha/hr-tools",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app",
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ZainebPenwala/world-clock-widget",
+      "repository": "ZainebPenwala/world-clock-widget",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:electron"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zvirox/agentic-tuneup-pro",
+      "repository": "zvirox/agentic-tuneup-pro",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zvirox/audio-labs-pro",
+      "repository": "zvirox/audio-labs-pro",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zvirox/easy-edits-pro",
+      "repository": "zvirox/easy-edits-pro",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zvirox/net-watch-pro",
+      "repository": "zvirox/net-watch-pro",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zvirox/screen-studio-pro",
+      "repository": "zvirox/screen-studio-pro",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zvirox/starship-control",
+      "repository": "zvirox/starship-control",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:tauri"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zyvorai/nivora",
+      "repository": "zyvorai/nivora",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zyvorai/vytrix",
+      "repository": "zyvorai/vytrix",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/zyvorai/zyvor-pharma-site",
+      "repository": "zyvorai/zyvor-pharma-site",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:desktop-app"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    }
+  ]
+}
