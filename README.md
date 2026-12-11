@@ -1,3 +1,23 @@
-# Awesome Indian Desktop Apps
+# Indian Desktop Apps
 
-Directory under preparation. Listings and contribution policy will be reviewed in an implementation pull request.
+Discover installable desktop software with documented platforms, distribution and release history.
+
+## Browse
+
+Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
+
+## Multimedia
+
+- [Red](https://github.com/keshavbhatt/red) — Native Qt 6 YouTube desktop client with Linux media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
+
+## Contribute
+
+Read [contribution guidelines](contributing.md), [inclusion criteria](docs/inclusion-criteria.md) and [research methodology](docs/research-methodology.md).
+
+## Related resources
+
+[Competitor and discovery register](docs/competitor-analysis.md).
+
+## License
+
+Original directory metadata and editorial descriptions: [CC0-1.0](LICENSE). Linked resources retain their own licenses.

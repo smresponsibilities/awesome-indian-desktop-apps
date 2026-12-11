@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Red",
+    "category": "Multimedia",
+    "url": "https://github.com/keshavbhatt/red",
+    "primary_source": "https://github.com/keshavbhatt/red",
+    "affiliation_source": "https://ktechpit.com/USS/public/index.php",
+    "affiliation_evidence": "Studio identifies itself as based in Kotdwara, Uttarakhand, India.",
+    "description": "Native Qt 6 YouTube desktop client with Linux media-key support, TV mode and a download queue.",
+    "verified_on": "2026-12-12",
+    "status": "documented",
+    "metadata": {
+      "license": "GPL-3.0",
+      "platforms": [
+        "Linux"
+      ],
+      "application_type": "native Qt 6 / C++20",
+      "distribution": [
+        "https://flathub.org/apps/com.ktechpit.red",
+        "https://github.com/keshavbhatt/red/releases/tag/v10.4.1"
+      ],
+      "install": "flatpak install flathub com.ktechpit.red",
+      "release": "v10.4.1",
+      "release_date": "2026-12-01",
+      "binary_test": "not executed"
+    }
+  }
+]

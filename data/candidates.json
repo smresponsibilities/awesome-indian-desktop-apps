@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://github.com/varnamproject/varnam-macOS",
+    "status": "under-review",
+    "reason": "GPL-3.0, v0.3 2022-02-28; verify developer affiliation and install support.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/opensourcebharat",
+    "status": "under-review",
+    "reason": "Public Made in India claim; identify canonical app and release.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/dsvakola/software",
+    "status": "under-review",
+    "reason": "Institutional catalog; qualify individual applications.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://ktechpit.com/USS/public/index.php",
+    "status": "under-review",
+    "reason": "Studio catalogs 24 apps; evaluate individually, avoid overrepresentation.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/SurgeDM/Surge",
+    "status": "under-review",
+    "reason": "TUI download manager; classify separately and verify affiliation.",
+    "checked_on": "2026-12-12"
+  }
+]
