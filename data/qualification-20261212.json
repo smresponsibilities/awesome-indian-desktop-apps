@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-12",
+  "status": "documented",
+  "records": [
+    {
+      "url": "https://github.com/Abbhiishek/claudeclip",
+      "status": "qualified",
+      "evidence": [
+        "https://github.com/Abbhiishek/claudeclip",
+        "https://github.com/Abbhiishek"
+      ],
+      "limitations": {
+        "license": "MIT",
+        "platforms": [
+          "Windows"
+        ],
+        "application_type": "native Win32 / Rust",
+        "distribution": [
+          "https://github.com/Abbhiishek/claudeclip/releases/tag/v0.2.0"
+        ],
+        "install": "See project README for portable and installed modes.",
+        "release": "v0.2.0",
+        "release_date": "2026-06-18",
+        "binary_test": "not executed"
+      }
+    },
+    {
+      "url": "https://github.com/neosubhamoy/neodlp",
+      "status": "qualified",
+      "evidence": [
+        "https://github.com/neosubhamoy/neodlp",
+        "https://github.com/neosubhamoy"
+      ],
+      "limitations": {
+        "license": "MIT",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "application_type": "Tauri desktop",
+        "distribution": [
+          "https://github.com/neosubhamoy/neodlp/releases/tag/v0.4.5",
+          "https://flathub.org/apps/com.neosubhamoy.neodlp"
+        ],
+        "install": "See README for WinGet, Homebrew and Flatpak.",
+        "release": "v0.4.5",
+        "release_date": "2026-05-27",
+        "binary_test": "not executed"
+      }
+    },
+    {
+      "url": "https://github.com/varnamproject/varnam-macOS",
+      "status": "qualified",
+      "evidence": [
+        "https://github.com/varnamproject/varnam-macOS",
+        "https://indicproject.org/"
+      ],
+      "limitations": {
+        "license": "GPL-3.0",
+        "platforms": [
+          "macOS"
+        ],
+        "application_type": "native input method",
+        "distribution": [
+          "https://github.com/varnamproject/varnam-macOS/releases/tag/v0.3"
+        ],
+        "install": "https://varnamproject.com/download/mac/",
+        "release": "v0.3",
+        "release_date": "2022-02-28",
+        "binary_test": "not executed; old release, current OS compatibility unverified"
+      }
+    }
+  ]
+}
