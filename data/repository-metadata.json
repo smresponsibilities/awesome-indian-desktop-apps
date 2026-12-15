@@ -1,0 +1,24 @@
+{
+  "requested_topics": [
+    "awesome",
+    "awesome-list",
+    "india",
+    "developer-community",
+    "open-source",
+    "curated-list",
+    "directory",
+    "desktop-app",
+    "desktop-applications",
+    "windows",
+    "macos",
+    "linux",
+    "cross-platform",
+    "software-directory"
+  ],
+  "applied_topics": [],
+  "visibility": "public",
+  "issues": true,
+  "homepage": null,
+  "social_preview": "not configured",
+  "reason": "Connector has no repository-settings or label creation mutation. Apply in GitHub UI after review."
+}

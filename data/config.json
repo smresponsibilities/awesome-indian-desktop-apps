@@ -1,0 +1,36 @@
+{
+  "title": "Indian Desktop Apps",
+  "purpose": "Discover installable desktop software with documented platforms, distribution and release history.",
+  "categories": [
+    "Productivity",
+    "Developer utilities",
+    "Multimedia",
+    "Accessibility",
+    "System utilities",
+    "Education",
+    "Scientific applications"
+  ],
+  "kind": "desktop",
+  "required_fields": [
+    "name",
+    "category",
+    "url",
+    "primary_source",
+    "affiliation_source",
+    "affiliation_evidence",
+    "description",
+    "verified_on",
+    "status",
+    "metadata"
+  ],
+  "metadata_fields": [
+    "license",
+    "platforms",
+    "application_type",
+    "distribution",
+    "install",
+    "release",
+    "release_date",
+    "binary_test"
+  ]
+}
