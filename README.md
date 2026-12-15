@@ -6,7 +6,9 @@ Discover installable desktop software with documented platforms, distribution an
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
-No entries have cleared all admission gates yet. This is a review branch, not a launch-ready directory.
+## Multimedia
+
+- [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
 ## Contribute
 
