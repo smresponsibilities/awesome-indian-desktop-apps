@@ -46,5 +46,23 @@
     "status": "rejected",
     "reason": "NeoDLP — existing reviewed lead. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/tonyantony300/dashbeam",
+    "status": "under-review",
+    "reason": "DashBeam (formerly AltSendme): AGPL-3.0, cross-platform peer-to-peer file transfer; public releases and FOSS United maintainer profile https://fossunited.org/grants/directory/tony_antony . Verify India affiliation, installation and security claims. 10.5k stars; desktop only, not underrated. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Anooppandikashala/invoiso",
+    "status": "under-review",
+    "reason": "Invoiso: MIT, offline GST-capable invoicing on Windows/Linux/macOS; releases https://github.com/Anooppandikashala/invoiso/releases ; maintainer and discovery evidence https://invoiso.co.in/about.html and https://platform.fossunited.org/grants/directory?tags=desktop . Verify installer and affiliation. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Priyanshu-1622/skiff-app",
+    "status": "under-review",
+    "reason": "Skiff: desktop SSH client with SFTP, tunnels and audit chain; official download https://skiffssh.me/download and maintainer https://fossunited.org/grants/directory/priyanshu . Desktop repository not accessible during web review; verify availability, license, affiliation and security before admission. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
   }
 ]
