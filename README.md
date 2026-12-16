@@ -6,6 +6,10 @@ Discover installable desktop software with documented platforms, distribution an
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
+## Productivity
+
+- [Invoiso](https://github.com/Anooppandikashala/invoiso) — Offline-first Flutter desktop invoicing and billing app for small businesses, with local SQLite storage, GST fields, UPI QR payments, inventory and PDF reports. [Evidence](https://github.com/Anooppandikashala).
+
 ## Multimedia
 
 - [NeoDLP](https://github.com/neosubhamoy/neodlp) — Graphical yt-dlp frontend with batch downloads, subtitle options and browser integration. [Evidence](https://github.com/neosubhamoy).
