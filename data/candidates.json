@@ -76,5 +76,17 @@
     "status": "under-review",
     "reason": "Apache-2.0; Windows installer and macOS DMG with checksum links, speech/text/video productivity. Self-stated India affiliation https://platform.fossunited.org/grants/directory?tags=desktop. Verify binary provenance, supported OS, offline versus cloud features, runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Karthikshabari/PersonalPlanner",
+    "status": "under-review",
+    "reason": "MIT, Linux/Windows/macOS/Android releases https://github.com/Karthikshabari/PersonalPlanner/releases; offline time-blocking and retrospective analysis. Author notes macOS only tested in CI. India affiliation not established, installation and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/aniruddhaadak80/OpenFile",
+    "status": "under-review",
+    "reason": "MIT file toolkit already queued in underrated directory. Creator https://forum.fossunited.org/t/openfile-360-free-file-tools-that-run-fully-in-your-browser-mit-licensed/9567 explicitly states India affiliation and Windows/macOS/Linux builds in addition to PWA. Verify distinct installable desktop artifacts, network behavior, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
