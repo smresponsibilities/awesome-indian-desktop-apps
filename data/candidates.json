@@ -184,5 +184,23 @@
     "status": "under-review",
     "reason": "Lekha OCR v3, Malayalam image-to-text desktop application from ICFOSS and SPACE Kerala; institutional project https://icfoss.in/index.php/project-details/19. GitHub v2 mirror https://github.com/space-kerala/LEKHA_OCR_VER2.0 has GPL-3.0, 3 stars and 71 commits, but do not transfer those metrics to v3. Verify current canonical version, v3 licensing, dependencies, release availability and OCR quality; historical implementation, runtime and consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vxlabs/KathaCut",
+    "status": "under-review",
+    "reason": "GPL-3.0-or-later caption editing desktop software with Malayalam text shaping and mixed-language speech support. Official India attribution https://kathacut.app/ and Windows/macOS installer instructions https://kathacut.app/download/. Verify current artifact signatures, offline versus optional cloud features, licensing and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/shubhattin/lipilekhika",
+    "status": "under-review",
+    "reason": "MIT Indic typing and conversion software; documented MSI, portable ZIP, macOS DMG and Linux Fcitx5 integration https://lipilekhika.in/download/. India affiliation https://github.com/shubhattin. Verify binaries, system input permissions, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Codegres-com/Bhasini",
+    "status": "under-review",
+    "reason": "MIT multilingual Indic editor with Windows desktop/AppX packaging source, Bangalore affiliation https://codegres.com/about/. Actual signed store distribution and installer not established; verify source build, language coverage, upstream attribution and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
