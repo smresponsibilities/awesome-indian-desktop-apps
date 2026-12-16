@@ -298,5 +298,11 @@
     "status": "under-review",
     "reason": "38 GitHub stars observed 2026-12-16; Apache-2.0. ComplyEaze Bridge is a Tauri/Rust + TypeScript MCP client for Claude Desktop that connects locally to TallyPrime, reads ledgers/trial balance/vouchers and prepares voucher files; optional posting is off by default and requires explicit approval. Publisher's terms identify SPMS Comply Eaze Solutions LLP, registered in Rajasthan, India. Release is still in development and unsigned. Critical privacy boundary: information Claude reads is sent to the selected AI provider; Bridge stores persistent local request logs and unmasked voucher copies; cannot undo posted vouchers. Website documents a keyboard-approval hazard on Windows and one published-version post test only. Never use production client books in evaluation; require synthetic test data, approval-flow, Tally reconciliation, local files retention and threat-model review. No security certification or tax/audit advice claim; consent and owner approval required.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/shoggi211/novipra-desktop",
+    "status": "under-review",
+    "reason": "AGPL-3.0 Windows desktop AI workspace designed explicitly for Indian advocates. Tauri 2/Rust shell, TypeScript sidecar, local SQLite/vector index, encrypted matter folders, local/Ollama and user-selected hosted AI providers, Indian citation formats and Indian Kanoon citation check. Source README documents read-only-by-default operation, explicit approval for file writes, citation verification and audit log. Early build; no signed installer or published release binaries found. README says Indian Kanoon API has not yet been tried; scanned-page vision processing sends page images off-device and supported-language scan behavior is not validated. A 17-task AI-graded benchmark is maintainer-reported, not lawyer evaluation. Client/confidential data risks vary by provider and region; do not use real client material without professional security review and firm authorization. Not legal advice or a substitute for advocate review. No independent legal accuracy/security audit.",
+    "checked_on": "2026-12-16"
   }
 ]
