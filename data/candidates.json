@@ -342,5 +342,11 @@
     "status": "requires-manual-verification",
     "reason": "Electron/React/SQLite Windows desktop accounting application with offline-first invoices, receipts, ledgers, GST calculations, multi-financial-year support and Speed Plus migration; repository documents MIT source and a free/premium product model. Creator India affiliation is not independently established; accounting correctness, licensing boundaries, release provenance/signing, WhatsApp integration behavior and migration safety require manual review; candidate only.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/madhanprasath1307/invoiceo",
+    "status": "requires-manual-verification",
+    "reason": "Cross-platform Flutter desktop billing/invoicing application with documented Windows, macOS and Linux installers, offline local business data, GST/VAT support, PDF/thermal receipts, inventory, backup/restore and multiple companies/users. MIT license is present. README discloses optional anonymous usage counts and source builds. India affiliation is suggested by the India-focused product site/GST/Tamil support but creator affiliation has not yet been independently established, and release signing/checksums, telemetry behavior and GST correctness require verification; candidate only.",
+    "checked_on": "2026-12-16"
   }
 ]
