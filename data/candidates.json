@@ -100,5 +100,11 @@
     "status": "under-review",
     "reason": "Desktop offline chess training app announced at https://forum.fossunited.org/t/introducing-8th-rank-open-source-chess-app-for-beginners-and-learners/9819. Windows/macOS/Linux claimed; source page inaccessible in web review, license, artifacts, affiliation and consent unresolved.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/lugvitc/whats4linux",
+    "status": "under-review",
+    "reason": "Native Go/GTK4 Linux unofficial WhatsApp client, AGPL-3.0; build script and Nix package documented. India affiliation https://lugvitc.tech/. Verify packaged release availability, credential security, protocol terms and installation; no account linked or runtime tested.",
+    "checked_on": "2026-12-16"
   }
 ]
