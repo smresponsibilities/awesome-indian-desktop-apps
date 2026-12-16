@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "name": "Red",
+    "category": "Multimedia",
+    "url": "https://github.com/keshavbhatt/red",
+    "primary_source": "https://github.com/keshavbhatt/red",
+    "affiliation_source": "https://ktechpit.com/USS/public/index.php",
+    "affiliation_evidence": "Developer studio identifies Kotdwara, Uttarakhand, India.",
+    "description": "Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue.",
+    "verified_on": "2026-12-15",
+    "status": "documented",
+    "metadata": {
+      "license": "GPL-3.0",
+      "platforms": [
+        "Linux"
+      ],
+      "application_type": "Native Qt 6 / C++20",
+      "distribution": [
+        "https://flathub.org/apps/com.ktechpit.red",
+        "https://github.com/keshavbhatt/red/releases/tag/v10.4.2"
+      ],
+      "install": "flatpak install flathub com.ktechpit.red",
+      "release": "v10.4.2",
+      "release_date": "2026-12-12",
+      "binary_test": "not executed",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/4#issuecomment-7737672466",
+      "https://github.com/keshavbhatt/red/releases/tag/v10.4.2"
+    ]
+  },
+  {
+    "name": "NeoDLP",
+    "category": "Multimedia",
+    "url": "https://github.com/neosubhamoy/neodlp",
+    "primary_source": "https://github.com/neosubhamoy/neodlp",
+    "affiliation_source": "https://github.com/neosubhamoy",
+    "affiliation_evidence": "Developer profile previously documented Kolkata, India.",
+    "description": "Graphical yt-dlp frontend with batch downloads, subtitle options and browser integration.",
+    "verified_on": "2026-12-15",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "application_type": "Tauri desktop",
+      "distribution": [
+        "https://github.com/neosubhamoy/neodlp/releases/tag/v0.4.5",
+        "https://flathub.org/apps/com.neosubhamoy.neodlp"
+      ],
+      "install": "See README for WinGet, Homebrew and Flatpak.",
+      "release": "v0.4.5",
+      "release_date": "2026-05-27",
+      "binary_test": "not executed; upstream platform testing status varies",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/3#issuecomment-7737864189"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/3#issuecomment-7737864189",
+      "https://github.com/neosubhamoy/neodlp/releases/tag/v0.4.5"
+    ]
+  }
+]
