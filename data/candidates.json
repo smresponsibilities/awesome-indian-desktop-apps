@@ -208,5 +208,11 @@
     "status": "under-review",
     "reason": "Aksharashala Malayalam font manager from Swathanthra Malayalam Computing https://old.smc.org.in/. MIT app, bundled fonts separately licensed; release v1.0.1 https://github.com/smc/font-installer/releases documents macOS 12+ and Windows 10+ installers on Intel/ARM architectures. Offline bundled fonts, user-level installation, preview, English/Malayalam UI. macOS not notarized; asset integrity and installation untested, consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/stultus/scriptty",
+    "status": "under-review",
+    "reason": "MIT Tauri/SvelteKit offline Malayalam/English screenwriting app, Indian two-column and Hollywood single-column PDF export, Fountain/FDX import, Mozhi/Inscript typing. India project/community affiliation https://stultus.in/projects/. Signed macOS DMG, Windows EXE/MSI and Linux DEB/AppImage/RPM documented in README; actual signatures and installation unverified. Consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
