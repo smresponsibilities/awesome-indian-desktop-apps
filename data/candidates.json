@@ -136,5 +136,17 @@
     "status": "under-review",
     "reason": "AGPL-3.0 local-first Tauri project manager, nested flow view, signed/notarized macOS DMG claimed in README, Windows/Linux build-only. VOCSO India affiliation https://www.vocso.com/software-development-services-company. Verify binary provenance, actual install and offline behavior, consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/rajeshkumaravel/sheaf-browser",
+    "status": "under-review",
+    "reason": "MIT local-first developer browser; README documents macOS DMG/ZIP, Windows EXE/ZIP and Linux AppImage/DEB, unsigned. India affiliation https://gist.github.com/rajeshkumaravel. Actual release assets, update security, installation and network behavior untested; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/rajeshkumaravel/kafka-offset-harbor",
+    "status": "under-review",
+    "reason": "Electron Kafka topic/message/consumer-lag desktop explorer with offset resets and demo cluster. README https://github.com/rajeshkumaravel/kafka-offset-harbor/blob/main/README.md documents CI release packaging; repository root inaccessible during review. Bengaluru affiliation https://gist.github.com/rajeshkumaravel. Verify license, actual release assets, credentials and destructive operation guardrails; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
