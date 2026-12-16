@@ -360,5 +360,11 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later native Windows document reader/editor with installer/build documentation, signed release policy, PDF/Word/image support, Indian-language OCR, transliteration and braille export. It is explicitly designed around NVDA/JAWS/Narrator workflows. Computer-access India affiliation remains to be independently confirmed; release/runtime and OCR claims require manual verification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/Sulekhanee-Native-Keyboard",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0-or-later Windows 10/11 native keyboard suite and editor for Sanskrit plus 12 other Indian languages. It has source/build documentation, configurable layouts, signed-release policy, old-font conversion and an explicit offline privacy policy. Computer-access India affiliation remains an independent verification gate; installer and Windows compatibility still need hands-on testing.",
+    "checked_on": "2026-12-16"
   }
 ]
