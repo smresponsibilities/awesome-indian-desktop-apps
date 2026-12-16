@@ -130,5 +130,11 @@
     "status": "under-review",
     "reason": "MIT Windows dictation app, local Whisper/OpenVINO, English/Hindi/Hinglish; developer self-stated Noida https://gist.github.com/smirk-dev. Documented ZIP release and unsigned executable; verify release provenance, installer, global hotkeys, microphone privacy and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vocso-com/WorkBase",
+    "status": "under-review",
+    "reason": "AGPL-3.0 local-first Tauri project manager, nested flow view, signed/notarized macOS DMG claimed in README, Windows/Linux build-only. VOCSO India affiliation https://www.vocso.com/software-development-services-company. Verify binary provenance, actual install and offline behavior, consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
