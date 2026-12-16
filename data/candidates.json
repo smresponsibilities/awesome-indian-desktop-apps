@@ -28,5 +28,17 @@
     "status": "under-review",
     "reason": "TUI download manager; classify separately and verify affiliation.",
     "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/osdag-admin/Osdag",
+    "status": "under-review",
+    "reason": "Previously editorially approved for underrated projects; structural steel design app from IIT Bombay with Windows installer and 3D/CAD functionality, LGPL-3.0 declared. Desktop directory consent and owner approval still required; do not disable antivirus or execute untrusted installer.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/azaek/cntrl",
+    "status": "under-review",
+    "reason": "Cntrl Bridge desktop API, Windows/macOS Tauri agent. MIT license observed; previous editorial approval was for underrated directory only. Scope, release/install evidence, affiliation, security and desktop-specific consent remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]
