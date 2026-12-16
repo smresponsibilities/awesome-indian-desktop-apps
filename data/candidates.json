@@ -172,5 +172,17 @@
     "status": "under-review",
     "reason": "MIT Tauri desktop application for BSE filings retrieval and local Markdown conversion. Documented macOS and Windows build targets; actual installers, maintainer India affiliation, local API security and runtime not verified. Hold pending affiliation and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/lios",
+    "status": "under-review",
+    "reason": "Linux Intelligent OCR Solution, Python desktop OCR supporting scanner/camera/PDF/image inputs, Tesseract/Cuneiform and low-vision reading. GitHub shows 147 stars and GPL-3.0 plus another license notice, reviewed 2026-12-16. Ubuntu package manpage https://manpages.ubuntu.com/manpages/resolute/man1/lios.1.html; India affiliation https://zendalona.com/about-us/ and https://solve.mit.edu/solutions/89409. Verify current package installation, license boundaries, accessibility and consent. Above underrated threshold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://gitlab.com/icfoss/lekha-OCR",
+    "status": "under-review",
+    "reason": "Lekha OCR v3, Malayalam image-to-text desktop application from ICFOSS and SPACE Kerala; institutional project https://icfoss.in/index.php/project-details/19. GitHub v2 mirror https://github.com/space-kerala/LEKHA_OCR_VER2.0 has GPL-3.0, 3 stars and 71 commits, but do not transfer those metrics to v3. Verify current canonical version, v3 licensing, dependencies, release availability and OCR quality; historical implementation, runtime and consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
