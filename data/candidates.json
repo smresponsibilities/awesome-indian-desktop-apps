@@ -148,5 +148,11 @@
     "status": "under-review",
     "reason": "Electron Kafka topic/message/consumer-lag desktop explorer with offset resets and demo cluster. README https://github.com/rajeshkumaravel/kafka-offset-harbor/blob/main/README.md documents CI release packaging; repository root inaccessible during review. Bengaluru affiliation https://gist.github.com/rajeshkumaravel. Verify license, actual release assets, credentials and destructive operation guardrails; consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/cinnyapp/cinny-desktop",
+    "status": "under-review",
+    "reason": "AGPL-3.0-only Matrix messaging desktop client, 896 stars observed 2026-12-16. Tauri-based Windows/macOS/Linux installers and Ed25519 verification instructions; creator explicitly states India at https://github.com/ajbura. Verify actual signatures, encryption implementation boundaries, update behavior and consent. Not eligible for underrated threshold.",
+    "checked_on": "2026-12-16"
   }
 ]
