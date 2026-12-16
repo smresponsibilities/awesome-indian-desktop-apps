@@ -154,5 +154,11 @@
     "status": "under-review",
     "reason": "AGPL-3.0-only Matrix messaging desktop client, 896 stars observed 2026-12-16. Tauri-based Windows/macOS/Linux installers and Ed25519 verification instructions; creator explicitly states India at https://github.com/ajbura. Verify actual signatures, encryption implementation boundaries, update behavior and consent. Not eligible for underrated threshold.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/BipulRaman/AppNest",
+    "status": "under-review",
+    "reason": "MIT Rust local application process manager; executable starts localhost web dashboard, not necessarily a conventional native GUI. README documents Windows/macOS/Linux release archives. India affiliation https://bipul.in/. Verify desktop scope, actual artifacts, localhost authorization and runtime; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
