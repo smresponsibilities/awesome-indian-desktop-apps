@@ -348,5 +348,11 @@
     "status": "requires-manual-verification",
     "reason": "Cross-platform Flutter desktop billing/invoicing application with documented Windows, macOS and Linux installers, offline local business data, GST/VAT support, PDF/thermal receipts, inventory, backup/restore and multiple companies/users. MIT license is present. README discloses optional anonymous usage counts and source builds. India affiliation is suggested by the India-focused product site/GST/Tamil support but creator affiliation has not yet been independently established, and release signing/checksums, telemetry behavior and GST correctness require verification; candidate only.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/LaTeX-Builder",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0 standalone Windows LaTeX editor, checker and builder with source/build scripts and installer workflow. It supports MiKTeX/TeX Live/Pandoc, extensive Indian-language document templates and accessibility-first keyboard/screen-reader operation. Author/organization India affiliation is not yet independently established; installer provenance and current Windows/assistive-technology compatibility require manual verification.",
+    "checked_on": "2026-12-16"
   }
 ]
