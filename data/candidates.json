@@ -70,5 +70,11 @@
     "status": "under-review",
     "reason": "MIT meeting transcription/diarization desktop application for Windows, macOS and Linux; releases https://github.com/Zackriya-Solutions/meetily/releases; India affiliation self-stated at https://forum.fossunited.org/t/meetily-an-open-source-alternative-to-granola-otter-and-fireflies-from-india-mit-runs-on-linux/9809. Verify installer, offline/privacy claims, feature tiers and consent. Not eligible for under-100-star directory.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/uzerkayat2004-gif/AI-Productivity-Flow",
+    "status": "under-review",
+    "reason": "Apache-2.0; Windows installer and macOS DMG with checksum links, speech/text/video productivity. Self-stated India affiliation https://platform.fossunited.org/grants/directory?tags=desktop. Verify binary provenance, supported OS, offline versus cloud features, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
