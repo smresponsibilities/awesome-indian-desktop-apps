@@ -124,5 +124,11 @@
     "status": "under-review",
     "reason": "IIT Bombay FOSSEE electronic design automation desktop suite, GPL-3.0; official installer and releases https://esim.fossee.in/downloads/ and https://github.com/FOSSEE/eSim/releases; v2.5 documentation https://esim.readthedocs.io/en/stable/code/overview.html. Integrated KiCad, Ngspice, GHDL and Makerchip. Distinct from eSim Cloud; verify platform-specific dependencies, installer authenticity, runtime and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smirk-dev/sotto",
+    "status": "under-review",
+    "reason": "MIT Windows dictation app, local Whisper/OpenVINO, English/Hindi/Hinglish; developer self-stated Noida https://gist.github.com/smirk-dev. Documented ZIP release and unsigned executable; verify release provenance, installer, global hotkeys, microphone privacy and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
