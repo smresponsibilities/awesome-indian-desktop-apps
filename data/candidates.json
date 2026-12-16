@@ -200,8 +200,9 @@
   {
     "url": "https://github.com/smc/font-installer",
     "status": "under-review",
-    "reason": "Aksharashala Malayalam font manager from Swathanthra Malayalam Computing https://old.smc.org.in/. MIT app, bundled fonts separately licensed; release v1.0.1 https://github.com/smc/font-installer/releases documents macOS 12+ and Windows 10+ installers on Intel/ARM architectures. Offline bundled fonts, user-level installation, preview, English/Malayalam UI. macOS not notarized; asset integrity and installation untested, consent pending.",
-    "checked_on": "2026-12-16"
+    "reason": "Aksharashala Malayalam font manager from Swathanthra Malayalam Computing https://old.smc.org.in/. MIT app, bundled fonts separately licensed; release v1.0.1 https://github.com/smc/font-installer/releases documents macOS 12+ and Windows 10+ installers on Intel/ARM architectures. Offline bundled fonts, user-level installation, preview, English/Malayalam UI. macOS not notarized; asset integrity and installation untested, consent pending. SMC maintainer permission and canonical-source confirmation requested in the coordinated SMC thread: https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48. The same candidate is tracked in desktop issue #19; no duplicate SMC outreach.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-underrated-indian-projects/issues/48"
   },
   {
     "url": "https://github.com/stultus/scriptty",
@@ -366,5 +367,12 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0 PyQt desktop Process Flow Diagram editor from IIT Bombay FOSSEE. It documents Windows installation and executable builds, with drag-and-drop process symbols, stream tables, multiple documents and save/load workflows. Current Windows compatibility, dependency age and release packaging need hands-on verification before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/AnandhuArjunan/English-Malayalam-Dictionary",
+    "status": "requires-manual-verification",
+    "reason": "Apache-2.0 JavaFX desktop English-to-Malayalam dictionary using the Olam English–Malayalam dataset, which the README identifies as ODbL (dataset licence is separate from application source). README documents a local Gradle build with JDK 14, Gradle 6.3 and OpenJFX 14. The README's CI badge points to an unrelated repository, and current Java/Gradle compatibility, packaging and maintenance status have not been verified. Creator permission and India-developer confirmation requested in issue #18: https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18. Keep out of published catalog until those points are resolved.",
+    "checked_on": "2026-12-16",
+    "permission_issue": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18"
   }
 ]
