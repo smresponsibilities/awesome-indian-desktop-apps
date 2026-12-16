@@ -274,5 +274,11 @@
     "status": "under-review",
     "reason": "MIT-licensed desktop GST billing app. Exact developer profile README self-identifies Prince Ramgarhia / DiceCodes and Batala, Punjab, India: https://github.com/IamRamgarhia/IamRamgarhia (source README). Repository page observed 587 stars, 244 forks and 852 commits on 2026-12-16, so exclude from the under-100-star Underrated Projects catalog. README documents Windows setup EXE, macOS shell install, Linux AppImage/.deb and Docker/NAS mode; detailed invoices, inventory, GSTR-1/3B/2B exports and offline workflows. Important: README explicitly states the Windows Setup is not signed; installers have not been independently downloaded, hash-verified or executed. Audit PowerShell/shell installers, update channel, local network pairing, PIN/session model, optional Google Drive backup, tax arithmetic and package provenance. No security, accounting or GST compliance certification; consent pending and no directory admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://invoicegstpro.technodweep.com/",
+    "status": "under-review",
+    "reason": "Proprietary commercial desktop product by Technodweep, independently distinguished from the separate MIT-licensed PHP/Yii2 web repository https://github.com/technodweep/gst-invoice. Official product page describes native Rust/egui + SQLite local-first app, 20 workspaces, Windows signed Microsoft Store distribution and Linux download route; 30-day trial, then ₹2,499 one-time lifetime license. Primary evidence: https://technodweep.com/case-studies/invoice-gst/ and https://invoicegstpro.technodweep.com/. India provenance: same official Technodweep brand's Petrodweep site lists Pune, Maharashtra address and +91 contact https://petrodweep.com/ (product-family linkage still needs owner confirmation). Product license is proprietary/commercial; do not inherit MIT license from adjacent PHP project. Linux artifact signature/version, installer hash, privacy/backup security, signed update channel, GST calculation accuracy and consent remain unverified. No physical install or tax-compliance certification.",
+    "checked_on": "2026-12-16"
   }
 ]
