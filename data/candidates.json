@@ -202,5 +202,11 @@
     "status": "under-review",
     "reason": "MIT multilingual Indic editor with Windows desktop/AppX packaging source, Bangalore affiliation https://codegres.com/about/. Actual signed store distribution and installer not established; verify source build, language coverage, upstream attribution and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smc/font-installer",
+    "status": "under-review",
+    "reason": "Aksharashala Malayalam font manager from Swathanthra Malayalam Computing https://old.smc.org.in/. MIT app, bundled fonts separately licensed; release v1.0.1 https://github.com/smc/font-installer/releases documents macOS 12+ and Windows 10+ installers on Intel/ARM architectures. Offline bundled fonts, user-level installation, preview, English/Malayalam UI. macOS not notarized; asset integrity and installation untested, consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
