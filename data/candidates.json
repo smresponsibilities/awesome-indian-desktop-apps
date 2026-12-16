@@ -166,5 +166,11 @@
     "status": "under-review",
     "reason": "Rust/Tauri/Svelte cross-platform YouTube Music client, 3.1k stars and 1349 commits observed 2026-12-16. Verified domain organization self-states India https://github.com/Clash-Projects; downloads https://lastwave.clashprojects.in/. Root license not established in reviewed tree; do not call FOSS without verification. Audit plugin execution, streaming service compatibility, release provenance and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/nandanpugalia/FilingForge",
+    "status": "under-review",
+    "reason": "MIT Tauri desktop application for BSE filings retrieval and local Markdown conversion. Documented macOS and Windows build targets; actual installers, maintainer India affiliation, local API security and runtime not verified. Hold pending affiliation and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
