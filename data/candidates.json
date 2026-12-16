@@ -1,9 +1,9 @@
 [
   {
     "url": "https://github.com/varnamproject/varnam-macOS",
-    "status": "under-review",
-    "reason": "GPL-3.0, v0.3 2022-02-28; verify developer affiliation and install support.",
-    "checked_on": "2026-12-12"
+    "status": "rejected",
+    "reason": "GPL-3.0, v0.3 2022-02-28; verify developer affiliation and install support. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
+    "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/opensourcebharat",
@@ -25,20 +25,188 @@
   },
   {
     "url": "https://github.com/SurgeDM/Surge",
-    "status": "under-review",
-    "reason": "TUI download manager; classify separately and verify affiliation.",
-    "checked_on": "2026-12-12"
+    "status": "rejected",
+    "reason": "TUI download manager; classify separately and verify affiliation. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
+    "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/osdag-admin/Osdag",
     "status": "under-review",
-    "reason": "Previously editorially approved for underrated projects; structural steel design app from IIT Bombay with Windows installer and 3D/CAD functionality, LGPL-3.0 declared. Desktop directory consent and owner approval still required; do not disable antivirus or execute untrusted installer.",
+    "reason": "Previously editorially approved for underrated projects; structural steel design app from IIT Bombay with Windows installer and 3D/CAD functionality, LGPL-3.0 declared. Desktop directory consent and owner approval still required; do not disable antivirus or execute untrusted installer. Directory-owner editorial shortlist approved 2026-12-16; not admitted. Final eligibility and directory-specific consent required.",
     "checked_on": "2026-12-16"
   },
   {
     "url": "https://github.com/azaek/cntrl",
     "status": "under-review",
-    "reason": "Cntrl Bridge desktop API, Windows/macOS Tauri agent. MIT license observed; previous editorial approval was for underrated directory only. Scope, release/install evidence, affiliation, security and desktop-specific consent remain under review.",
+    "reason": "Cntrl Bridge desktop API, Windows/macOS Tauri agent. MIT license observed; previous editorial approval was for underrated directory only. Scope, release/install evidence, affiliation, security and desktop-specific consent remain under review. Directory-owner editorial shortlist approved 2026-12-16; not admitted. Final eligibility and directory-specific consent required.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/neosubhamoy/neodlp",
+    "status": "rejected",
+    "reason": "NeoDLP — existing reviewed lead. Directory-owner editorial decision: rejected 2026-12-16. Do not promote without new approval.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/tonyantony300/dashbeam",
+    "status": "under-review",
+    "reason": "DashBeam (formerly AltSendme): AGPL-3.0, cross-platform peer-to-peer file transfer; public releases and FOSS United maintainer profile https://fossunited.org/grants/directory/tony_antony . Verify India affiliation, installation and security claims. 10.5k stars; desktop only, not underrated. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Anooppandikashala/invoiso",
+    "status": "under-review",
+    "reason": "Invoiso: MIT, offline GST-capable invoicing on Windows/Linux/macOS; releases https://github.com/Anooppandikashala/invoiso/releases ; maintainer and discovery evidence https://invoiso.co.in/about.html and https://platform.fossunited.org/grants/directory?tags=desktop . Verify installer and affiliation. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Priyanshu-1622/skiff-app",
+    "status": "under-review",
+    "reason": "Skiff: desktop SSH client with SFTP, tunnels and audit chain; official download https://skiffssh.me/download and maintainer https://fossunited.org/grants/directory/priyanshu . Desktop repository not accessible during web review; verify availability, license, affiliation and security before admission. New research lead only; no outreach authorized.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Zackriya-Solutions/meetily",
+    "status": "under-review",
+    "reason": "MIT meeting transcription/diarization desktop application for Windows, macOS and Linux; releases https://github.com/Zackriya-Solutions/meetily/releases; India affiliation self-stated at https://forum.fossunited.org/t/meetily-an-open-source-alternative-to-granola-otter-and-fireflies-from-india-mit-runs-on-linux/9809. Verify installer, offline/privacy claims, feature tiers and consent. Not eligible for under-100-star directory.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/uzerkayat2004-gif/AI-Productivity-Flow",
+    "status": "under-review",
+    "reason": "Apache-2.0; Windows installer and macOS DMG with checksum links, speech/text/video productivity. Self-stated India affiliation https://platform.fossunited.org/grants/directory?tags=desktop. Verify binary provenance, supported OS, offline versus cloud features, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Karthikshabari/PersonalPlanner",
+    "status": "under-review",
+    "reason": "MIT, Linux/Windows/macOS/Android releases https://github.com/Karthikshabari/PersonalPlanner/releases; offline time-blocking and retrospective analysis. Author notes macOS only tested in CI. India affiliation not established, installation and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/aniruddhaadak80/OpenFile",
+    "status": "under-review",
+    "reason": "MIT file toolkit already queued in underrated directory. Creator https://forum.fossunited.org/t/openfile-360-free-file-tools-that-run-fully-in-your-browser-mit-licensed/9567 explicitly states India affiliation and Windows/macOS/Linux builds in addition to PWA. Verify distinct installable desktop artifacts, network behavior, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/teriflix/scrite",
+    "status": "under-review",
+    "reason": "GPLv3 source per https://www.scrite.io/license/; Bengaluru-based cross-platform screenwriting with Indic language support. Official downloads https://www.scrite.io/downloads and subscription https://www.scrite.io/subscription-plans/: prebuilt binary trial/subscription, not necessarily free despite source license. Verify installation and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Abhiraj-Tulsyan/eighth-rank",
+    "status": "under-review",
+    "reason": "Desktop offline chess training app announced at https://forum.fossunited.org/t/introducing-8th-rank-open-source-chess-app-for-beginners-and-learners/9819. Windows/macOS/Linux claimed; source page inaccessible in web review, license, artifacts, affiliation and consent unresolved.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/lugvitc/whats4linux",
+    "status": "under-review",
+    "reason": "Native Go/GTK4 Linux unofficial WhatsApp client, AGPL-3.0; build script and Nix package documented. India affiliation https://lugvitc.tech/. Verify packaged release availability, credential security, protocol terms and installation; no account linked or runtime tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/opensourcebharat/lekhini",
+    "status": "under-review",
+    "reason": "MIT, 6 stars, 28 commits observed 2026-12-16; Made in India explicitly stated; multi-monitor screen annotation overlay built with Electron/SolidJS. Documented cross-platform build targets; verify published artifacts, screen capture and optional AI privacy, runtime and consent. Distinct project from existing organization-level lead.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Ameen-Sha-Cheerangan/nautilus-image-converter-gnome43plus",
+    "status": "under-review",
+    "reason": "GNOME Files context-menu image conversion/compression extension; author announcement https://forum.fossunited.org/t/hit-exact-image-file-sizes-convert-formats-via-right-click-in-gnome-files-enhanced-nautilus-image-converter-extension/8695. Primary GitHub inaccessible in web review; hold pending license, affiliation, originality versus upstream and installation. Desktop integration, not browser extension.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/eSim",
+    "status": "under-review",
+    "reason": "IIT Bombay FOSSEE electronic design automation desktop suite, GPL-3.0; official installer and releases https://esim.fossee.in/downloads/ and https://github.com/FOSSEE/eSim/releases; v2.5 documentation https://esim.readthedocs.io/en/stable/code/overview.html. Integrated KiCad, Ngspice, GHDL and Makerchip. Distinct from eSim Cloud; verify platform-specific dependencies, installer authenticity, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smirk-dev/sotto",
+    "status": "under-review",
+    "reason": "MIT Windows dictation app, local Whisper/OpenVINO, English/Hindi/Hinglish; developer self-stated Noida https://gist.github.com/smirk-dev. Documented ZIP release and unsigned executable; verify release provenance, installer, global hotkeys, microphone privacy and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vocso-com/WorkBase",
+    "status": "under-review",
+    "reason": "AGPL-3.0 local-first Tauri project manager, nested flow view, signed/notarized macOS DMG claimed in README, Windows/Linux build-only. VOCSO India affiliation https://www.vocso.com/software-development-services-company. Verify binary provenance, actual install and offline behavior, consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/rajeshkumaravel/sheaf-browser",
+    "status": "under-review",
+    "reason": "MIT local-first developer browser; README documents macOS DMG/ZIP, Windows EXE/ZIP and Linux AppImage/DEB, unsigned. India affiliation https://gist.github.com/rajeshkumaravel. Actual release assets, update security, installation and network behavior untested; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/rajeshkumaravel/kafka-offset-harbor",
+    "status": "under-review",
+    "reason": "Electron Kafka topic/message/consumer-lag desktop explorer with offset resets and demo cluster. README https://github.com/rajeshkumaravel/kafka-offset-harbor/blob/main/README.md documents CI release packaging; repository root inaccessible during review. Bengaluru affiliation https://gist.github.com/rajeshkumaravel. Verify license, actual release assets, credentials and destructive operation guardrails; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/cinnyapp/cinny-desktop",
+    "status": "under-review",
+    "reason": "AGPL-3.0-only Matrix messaging desktop client, 896 stars observed 2026-12-16. Tauri-based Windows/macOS/Linux installers and Ed25519 verification instructions; creator explicitly states India at https://github.com/ajbura. Verify actual signatures, encryption implementation boundaries, update behavior and consent. Not eligible for underrated threshold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/BipulRaman/AppNest",
+    "status": "under-review",
+    "reason": "MIT Rust local application process manager; executable starts localhost web dashboard, not necessarily a conventional native GUI. README documents Windows/macOS/Linux release archives. India affiliation https://bipul.in/. Verify desktop scope, actual artifacts, localhost authorization and runtime; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Clash-Projects/LastWave-Desktop",
+    "status": "under-review",
+    "reason": "Rust/Tauri/Svelte cross-platform YouTube Music client, 3.1k stars and 1349 commits observed 2026-12-16. Verified domain organization self-states India https://github.com/Clash-Projects; downloads https://lastwave.clashprojects.in/. Root license not established in reviewed tree; do not call FOSS without verification. Audit plugin execution, streaming service compatibility, release provenance and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/nandanpugalia/FilingForge",
+    "status": "under-review",
+    "reason": "MIT Tauri desktop application for BSE filings retrieval and local Markdown conversion. Documented macOS and Windows build targets; actual installers, maintainer India affiliation, local API security and runtime not verified. Hold pending affiliation and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/zendalona/lios",
+    "status": "under-review",
+    "reason": "Linux Intelligent OCR Solution, Python desktop OCR supporting scanner/camera/PDF/image inputs, Tesseract/Cuneiform and low-vision reading. GitHub shows 147 stars and GPL-3.0 plus another license notice, reviewed 2026-12-16. Ubuntu package manpage https://manpages.ubuntu.com/manpages/resolute/man1/lios.1.html; India affiliation https://zendalona.com/about-us/ and https://solve.mit.edu/solutions/89409. Verify current package installation, license boundaries, accessibility and consent. Above underrated threshold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://gitlab.com/icfoss/lekha-OCR",
+    "status": "under-review",
+    "reason": "Lekha OCR v3, Malayalam image-to-text desktop application from ICFOSS and SPACE Kerala; institutional project https://icfoss.in/index.php/project-details/19. GitHub v2 mirror https://github.com/space-kerala/LEKHA_OCR_VER2.0 has GPL-3.0, 3 stars and 71 commits, but do not transfer those metrics to v3. Verify current canonical version, v3 licensing, dependencies, release availability and OCR quality; historical implementation, runtime and consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/vxlabs/KathaCut",
+    "status": "under-review",
+    "reason": "GPL-3.0-or-later caption editing desktop software with Malayalam text shaping and mixed-language speech support. Official India attribution https://kathacut.app/ and Windows/macOS installer instructions https://kathacut.app/download/. Verify current artifact signatures, offline versus optional cloud features, licensing and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/shubhattin/lipilekhika",
+    "status": "under-review",
+    "reason": "MIT Indic typing and conversion software; documented MSI, portable ZIP, macOS DMG and Linux Fcitx5 integration https://lipilekhika.in/download/. India affiliation https://github.com/shubhattin. Verify binaries, system input permissions, runtime and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Codegres-com/Bhasini",
+    "status": "under-review",
+    "reason": "MIT multilingual Indic editor with Windows desktop/AppX packaging source, Bangalore affiliation https://codegres.com/about/. Actual signed store distribution and installer not established; verify source build, language coverage, upstream attribution and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/smc/font-installer",
+    "status": "under-review",
+    "reason": "Aksharashala Malayalam font manager from Swathanthra Malayalam Computing https://old.smc.org.in/. MIT app, bundled fonts separately licensed; release v1.0.1 https://github.com/smc/font-installer/releases documents macOS 12+ and Windows 10+ installers on Intel/ARM architectures. Offline bundled fonts, user-level installation, preview, English/Malayalam UI. macOS not notarized; asset integrity and installation untested, consent pending.",
     "checked_on": "2026-12-16"
   }
 ]
