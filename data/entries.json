@@ -62,5 +62,41 @@
       "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/3#issuecomment-7737864189",
       "https://github.com/neosubhamoy/neodlp/releases/tag/v0.4.5"
     ]
+  },
+  {
+    "name": "Invoiso",
+    "category": "Productivity",
+    "url": "https://github.com/Anooppandikashala/invoiso",
+    "primary_source": "https://github.com/Anooppandikashala/invoiso",
+    "affiliation_source": "https://github.com/Anooppandikashala",
+    "affiliation_evidence": "Maintainer's public profile identifies ANOOP P in Palakkad, Kerala, India; project README describes the app as offline billing software for small businesses.",
+    "description": "Offline-first Flutter desktop invoicing and billing app for small businesses, with local SQLite storage, GST fields, UPI QR payments, inventory and PDF reports.",
+    "verified_on": "2026-12-16",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "application_type": "Flutter / Dart desktop application with SQLite local storage",
+      "distribution": [
+        "https://github.com/Anooppandikashala/invoiso/releases",
+        "https://invoiso.co.in/download.html"
+      ],
+      "install": "Use the official download page for platform-specific packages; installer execution and signatures were not tested in this review.",
+      "release": "4.6.1 (pubspec.yaml source manifest; public release asset version not independently reconciled)",
+      "release_date": "Not independently verified",
+      "binary_test": "not executed; package signatures not independently verified",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/8#issuecomment-7770278700"
+    },
+    "sources": [
+      "https://github.com/Anooppandikashala/invoiso",
+      "https://github.com/Anooppandikashala/invoiso/blob/main/pubspec.yaml",
+      "https://github.com/Anooppandikashala/invoiso/blob/main/LICENSE",
+      "https://github.com/Anooppandikashala",
+      "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/8#issuecomment-7770278700"
+    ]
   }
 ]
