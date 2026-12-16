@@ -106,5 +106,17 @@
     "status": "under-review",
     "reason": "Native Go/GTK4 Linux unofficial WhatsApp client, AGPL-3.0; build script and Nix package documented. India affiliation https://lugvitc.tech/. Verify packaged release availability, credential security, protocol terms and installation; no account linked or runtime tested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/opensourcebharat/lekhini",
+    "status": "under-review",
+    "reason": "MIT, 6 stars, 28 commits observed 2026-12-16; Made in India explicitly stated; multi-monitor screen annotation overlay built with Electron/SolidJS. Documented cross-platform build targets; verify published artifacts, screen capture and optional AI privacy, runtime and consent. Distinct project from existing organization-level lead.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Ameen-Sha-Cheerangan/nautilus-image-converter-gnome43plus",
+    "status": "under-review",
+    "reason": "GNOME Files context-menu image conversion/compression extension; author announcement https://forum.fossunited.org/t/hit-exact-image-file-sizes-convert-formats-via-right-click-in-gnome-files-enhanced-nautilus-image-converter-extension/8695. Primary GitHub inaccessible in web review; hold pending license, affiliation, originality versus upstream and installation. Desktop integration, not browser extension.",
+    "checked_on": "2026-12-16"
   }
 ]
