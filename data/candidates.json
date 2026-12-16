@@ -262,5 +262,11 @@
     "status": "under-review",
     "reason": "Official Varnam project IBus desktop input-method engine for GNU/Linux. README inspected 2026-12-16 describes Malayalam typing, GTK preferences, Ubuntu build commands and system-wide IBus registration; Go implementation of libibus. Distinct from Fcitx5 adapter and macOS Varnam app. License file not found at root: verify applicable license, actual Linux compatibility, installer provenance, India affiliation and consent before admission; no system modifications or builds performed.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/xIBBAx/clayvoyant",
+    "status": "under-review",
+    "reason": "MIT desktop/local animation generation software: text scene scripts produce stop-motion-style clay films; README inspected 2026-12-16 documents local processing and sample film. Verify whether actual desktop GUI/packaged installer exists versus CLI-only tool, supported platforms, source-to-release parity, creator India affiliation, offline model assets and consent. Local computer execution alone does not establish desktop-app category; hold.",
+    "checked_on": "2026-12-16"
   }
 ]
