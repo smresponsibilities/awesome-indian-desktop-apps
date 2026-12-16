@@ -330,5 +330,17 @@
     "status": "requires-manual-verification",
     "reason": "1 GitHub star verified 2026-12-16; GPL-3.0, archived non-fork Windows Kannada phonetic keyboard distributed as an installable keyboard layout with setup instructions and source KLC file. Designed to type Kannada across desktop applications and specifically documents accessibility motivation for visually impaired users. Creator India affiliation, current Windows compatibility, installer provenance/signing and maintainer consent are unverified. Candidate only pending those checks and owner approval.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/mumbaicatalyst/business-records-desk",
+    "status": "requires-manual-verification",
+    "reason": "Electron desktop invoicing and expense tracker with India-first financial-year/accountant-export workflows; MIT repository, local single-user data model, and an unsigned Apple Silicon preview are documented. Creator India affiliation is not independently established, and signing/notarization, clean-system portability, Google OAuth/AI integrations, security review, and supplied invoice-template redistribution rights remain open; candidate only.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/akashnikhra/LedgerMitra",
+    "status": "requires-manual-verification",
+    "reason": "Electron/React/SQLite Windows desktop accounting application with offline-first invoices, receipts, ledgers, GST calculations, multi-financial-year support and Speed Plus migration; repository documents MIT source and a free/premium product model. Creator India affiliation is not independently established; accounting correctness, licensing boundaries, release provenance/signing, WhatsApp integration behavior and migration safety require manual review; candidate only.",
+    "checked_on": "2026-12-16"
   }
 ]
