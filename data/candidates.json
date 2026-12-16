@@ -118,5 +118,11 @@
     "status": "under-review",
     "reason": "GNOME Files context-menu image conversion/compression extension; author announcement https://forum.fossunited.org/t/hit-exact-image-file-sizes-convert-formats-via-right-click-in-gnome-files-enhanced-nautilus-image-converter-extension/8695. Primary GitHub inaccessible in web review; hold pending license, affiliation, originality versus upstream and installation. Desktop integration, not browser extension.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/eSim",
+    "status": "under-review",
+    "reason": "IIT Bombay FOSSEE electronic design automation desktop suite, GPL-3.0; official installer and releases https://esim.fossee.in/downloads/ and https://github.com/FOSSEE/eSim/releases; v2.5 documentation https://esim.readthedocs.io/en/stable/code/overview.html. Integrated KiCad, Ngspice, GHDL and Makerchip. Distinct from eSim Cloud; verify platform-specific dependencies, installer authenticity, runtime and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
