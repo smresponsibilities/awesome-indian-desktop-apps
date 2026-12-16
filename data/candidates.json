@@ -354,5 +354,11 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0 standalone Windows LaTeX editor, checker and builder with source/build scripts and installer workflow. It supports MiKTeX/TeX Live/Pandoc, extensive Indian-language document templates and accessibility-first keyboard/screen-reader operation. Author/organization India affiliation is not yet independently established; installer provenance and current Windows/assistive-technology compatibility require manual verification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/SharadaReader",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0-or-later native Windows document reader/editor with installer/build documentation, signed release policy, PDF/Word/image support, Indian-language OCR, transliteration and braille export. It is explicitly designed around NVDA/JAWS/Narrator workflows. Computer-access India affiliation remains to be independently confirmed; release/runtime and OCR claims require manual verification.",
+    "checked_on": "2026-12-16"
   }
 ]
