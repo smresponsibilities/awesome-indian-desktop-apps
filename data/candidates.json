@@ -324,5 +324,11 @@
     "status": "requires-manual-verification",
     "reason": "0 GitHub stars verified 2026-12-16; MIT, non-fork. Native Tauri desktop ERP for battery retailers with React/TypeScript UI, Express/SQLite backend, Indian GST reporting, inventory/serial/warranty workflows, backups and optional local/cloud AI. README provides desktop build instructions and Tauri packaging architecture. No runtime/package/signing verification performed; GST/e-invoice correctness, local network/mobile-companion security, installer provenance and AI/OCR data handling need audit. India-market purpose is explicit, but creator India affiliation remains independently unverified; candidate only pending affiliation evidence, maintainer consent and owner approval.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Computer-access/SulekhaneeNativeKeyboareLayout",
+    "status": "requires-manual-verification",
+    "reason": "1 GitHub star verified 2026-12-16; GPL-3.0, archived non-fork Windows Kannada phonetic keyboard distributed as an installable keyboard layout with setup instructions and source KLC file. Designed to type Kannada across desktop applications and specifically documents accessibility motivation for visually impaired users. Creator India affiliation, current Windows compatibility, installer provenance/signing and maintainer consent are unverified. Candidate only pending those checks and owner approval.",
+    "checked_on": "2026-12-16"
   }
 ]
