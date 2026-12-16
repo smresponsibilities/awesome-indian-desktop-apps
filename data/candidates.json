@@ -280,5 +280,11 @@
     "status": "under-review",
     "reason": "Proprietary commercial desktop product by Technodweep, independently distinguished from the separate MIT-licensed PHP/Yii2 web repository https://github.com/technodweep/gst-invoice. Official product page describes native Rust/egui + SQLite local-first app, 20 workspaces, Windows signed Microsoft Store distribution and Linux download route; 30-day trial, then ₹2,499 one-time lifetime license. Primary evidence: https://technodweep.com/case-studies/invoice-gst/ and https://invoicegstpro.technodweep.com/. India provenance: same official Technodweep brand's Petrodweep site lists Pune, Maharashtra address and +91 contact https://petrodweep.com/ (product-family linkage still needs owner confirmation). Product license is proprietary/commercial; do not inherit MIT license from adjacent PHP project. Linux artifact signature/version, installer hash, privacy/backup security, signed update channel, GST calculation accuracy and consent remain unverified. No physical install or tax-compliance certification.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/tungaantu/BillSathi",
+    "status": "under-review",
+    "reason": "MIT-licensed offline-first Windows GST billing, POS, inventory and accounting desktop application; current public GitHub snapshot 2 stars, so qualifies for under-100-star research. Developer profile README explicitly says Antu Tunga is a developer from India https://github.com/tungaantu/tungaantu. Stack: Electron, React, TypeScript, SQLite/sql.js, Drizzle, English/Hindi; integer-paise calculations and transactional writes documented. Release 0.1.0 is an early public release. README explicitly discloses unsigned Windows installer, local SQLite database not encrypted, single-computer operation, manual UPI confirmation, possible slower saves for very large datasets, and financial-year opening-balance edit restriction. Release SHA256SUMS supports download integrity but not publisher identity. No physical testing, security certification, tax filing/IRN, multi-device or printer compatibility claim. Explicit owner consent still required before admission.",
+    "checked_on": "2026-12-16"
   }
 ]
