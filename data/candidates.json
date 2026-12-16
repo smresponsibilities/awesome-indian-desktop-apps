@@ -359,5 +359,11 @@
     "status": "requires-manual-verification",
     "reason": "GPL-3.0-or-later Windows 10/11 native keyboard suite and editor for Sanskrit plus 12 other Indian languages. It has source/build documentation, configurable layouts, signed-release policy, old-font conversion and an explicit offline privacy policy. Computer-access India affiliation remains an independent verification gate; installer and Windows compatibility still need hands-on testing.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/FOSSEE/Chemical-PFD",
+    "status": "requires-manual-verification",
+    "reason": "GPL-3.0 PyQt desktop Process Flow Diagram editor from IIT Bombay FOSSEE. It documents Windows installation and executable builds, with drag-and-drop process symbols, stream tables, multiple documents and save/load workflows. Current Windows compatibility, dependency age and release packaging need hands-on verification before admission.",
+    "checked_on": "2026-12-16"
   }
 ]
