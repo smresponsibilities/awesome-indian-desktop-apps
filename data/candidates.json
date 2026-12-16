@@ -268,5 +268,11 @@
     "status": "under-review",
     "reason": "MIT desktop/local animation generation software: text scene scripts produce stop-motion-style clay films; README inspected 2026-12-16 documents local processing and sample film. Verify whether actual desktop GUI/packaged installer exists versus CLI-only tool, supported platforms, source-to-release parity, creator India affiliation, offline model assets and consent. Local computer execution alone does not establish desktop-app category; hold.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/IamRamgarhia/Free-GST-Billing-Software",
+    "status": "under-review",
+    "reason": "MIT-licensed desktop GST billing app. Exact developer profile README self-identifies Prince Ramgarhia / DiceCodes and Batala, Punjab, India: https://github.com/IamRamgarhia/IamRamgarhia (source README). Repository page observed 587 stars, 244 forks and 852 commits on 2026-12-16, so exclude from the under-100-star Underrated Projects catalog. README documents Windows setup EXE, macOS shell install, Linux AppImage/.deb and Docker/NAS mode; detailed invoices, inventory, GSTR-1/3B/2B exports and offline workflows. Important: README explicitly states the Windows Setup is not signed; installers have not been independently downloaded, hash-verified or executed. Audit PowerShell/shell installers, update channel, local network pairing, PIN/session model, optional Google Drive backup, tax arithmetic and package provenance. No security, accounting or GST compliance certification; consent pending and no directory admission.",
+    "checked_on": "2026-12-16"
   }
 ]
