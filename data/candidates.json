@@ -250,5 +250,17 @@
     "status": "under-review",
     "reason": "MIT Windows Electron command center. Static source audit 2026-12-16: root package.json version 0.1.7 (blob 89b44e70), apps/desktop/package.json version 0.3.0 (blob 2a890dc0); earlier reported release v0.6.1 requires independent tag/artifact-to-source reconciliation. .github/workflows/release.yml blob 1bd44c07 builds Windows installer and uploads draft release on version tag, but workflow contains no explicit SHA-256 publishing, signing, provenance attestation or runtime security tests. Installer is described as unsigned; do not instruct bypass of SmartScreen as proof of safety. Review optional cloud integrations, command execution, vault, local network service, actual release assets and India affiliation before admission. No binary execution, hash check or consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/varnamproject/varnam-fcitx5",
+    "status": "under-review",
+    "reason": "Official Varnam project Fcitx5 desktop input-method integration. Direct GitHub source inspection 2026-12-16: README documents C++17, CMake, GoVarnam, Fcitx5 and schemes, with Linux build/install, AUR and Nix links; LICENSE file GPL-3.0. Indian-language input project affiliation established through Varnam ecosystem, but legal India-based maintainer affiliation and latest release, installation tests, accessibility, package provenance and consent remain to verify. Distinct from existing varnam-macOS and GoVarnam core candidates; no package executed.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/varnamproject/govarnam-ibus",
+    "status": "under-review",
+    "reason": "Official Varnam project IBus desktop input-method engine for GNU/Linux. README inspected 2026-12-16 describes Malayalam typing, GTK preferences, Ubuntu build commands and system-wide IBus registration; Go implementation of libibus. Distinct from Fcitx5 adapter and macOS Varnam app. License file not found at root: verify applicable license, actual Linux compatibility, installer provenance, India affiliation and consent before admission; no system modifications or builds performed.",
+    "checked_on": "2026-12-16"
   }
 ]
