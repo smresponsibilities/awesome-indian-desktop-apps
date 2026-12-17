@@ -12,7 +12,6 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Multimedia
 
-- [NeoDLP](https://github.com/neosubhamoy/neodlp) — Graphical yt-dlp frontend with batch downloads, subtitle options and browser integration. [Evidence](https://github.com/neosubhamoy).
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
 ## Contribute
