@@ -385,5 +385,23 @@
     "status": "requires-manual-verification",
     "reason": "MIT React/TypeScript/Electron RTI drafting app for India's Right to Information process. README documents plain-language intake, authority suggestions, editable Section 6(1) drafts, local saved requests, print/PDF export and an Electron launch path; it explicitly states the app does not submit RTIs or provide legal advice. Creator India affiliation, authority/fee data accuracy, desktop packaging quality, current RTI guidance and maintainer permission require independent verification.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/Roxonic-Private-Limited/roxonic-invoice",
+    "status": "requires-manual-verification",
+    "reason": "MIT Electron Windows x64 offline-first invoicing application published by Roxonic Private Limited, with Microsoft Store and standalone distribution documented. Implements local customer/product storage, GSTIN/PAN/UPI fields, CGST/SGST tax treatments, printing/PDF and NSIS packaging. Verify publisher India incorporation/affiliation, GST calculation correctness, Store publisher identity, installer signing/provenance, privacy claims and maintainer permission before admission.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/VishwasSK15/AgriDesk",
+    "status": "requires-manual-verification",
+    "reason": "MIT Electron/React/SQLite offline-first Windows billing and inventory application specifically for Indian agricultural input retailers. Implements agricultural GST invoicing, batch/expiry tracking, fertilizer/pesticide dealer-license fields, farmer khata, thermal/A4 printing and automated acceptance/PDF tests. Verify creator India affiliation, statutory/GST assumptions, production release/signing, database migration/backup safety and maintainer permission before admission.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/imbikramsaha/openpos",
+    "status": "requires-manual-verification",
+    "reason": "MIT offline-first POS with actual Electron desktop packaging for Windows, macOS and Linux plus web/mobile builds. README documents downloadable desktop installers, GST invoices, cash/UPI workflows, multilingual UI and local operation. Installers are explicitly not code-signed, so verify creator India affiliation, release checksums/provenance, GST/accounting behavior, update security, privacy/sync behavior and maintainer permission before admission.",
+    "checked_on": "2026-12-19"
   }
 ]
