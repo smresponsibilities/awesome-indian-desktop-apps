@@ -379,5 +379,11 @@
     "checked_on": "2026-12-18",
     "permission_issue": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18",
     "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18#issuecomment-7793761587"
+  },
+  {
+    "url": "https://github.com/Joepvt/RTI",
+    "status": "requires-manual-verification",
+    "reason": "MIT React/TypeScript/Electron RTI drafting app for India's Right to Information process. README documents plain-language intake, authority suggestions, editable Section 6(1) drafts, local saved requests, print/PDF export and an Electron launch path; it explicitly states the app does not submit RTIs or provide legal advice. Creator India affiliation, authority/fee data accuracy, desktop packaging quality, current RTI guidance and maintainer permission require independent verification.",
+    "checked_on": "2026-12-19"
   }
 ]
