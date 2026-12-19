@@ -65,5 +65,40 @@
       "https://github.com/Anooppandikashala",
       "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/8#issuecomment-7770278700"
     ]
+  },
+  {
+    "name": "Ledgerly",
+    "category": "Productivity",
+    "url": "https://github.com/DevanshChoubey/tally-oss",
+    "primary_source": "https://github.com/DevanshChoubey/tally-oss/tree/v1.0.2",
+    "affiliation_source": "https://github.com/DevanshChoubey",
+    "affiliation_evidence": "Developer publicly identifies Sagar, India; the project documents accounting workflows for Indian small businesses.",
+    "description": "Local-first Rust desktop accounting app for Indian small businesses, with GST reports, bank reconciliation and Tally XML import.",
+    "verified_on": "2026-12-19",
+    "status": "documented",
+    "metadata": {
+      "license": "AGPL-3.0-or-later for the app and distributions; four reusable crates MIT OR Apache-2.0; fonts OFL-1.1",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "application_type": "Rust / egui desktop application",
+      "distribution": [
+        "https://github.com/DevanshChoubey/tally-oss/releases/tag/v1.0.2"
+      ],
+      "install": "Upstream release provides Windows x64 setup, macOS Apple Silicon disk image and Linux x86_64 packages. Review the publisher’s installation and signing notes. Windows and macOS packages are not advertised as signed installers.",
+      "release": "v1.0.2",
+      "release_date": "2026-11-29",
+      "binary_test": "Windows setup, macOS ARM64 disk image and Debian amd64 package matched published SHA-256; installers were not executed. No accounting validation or tax-compliance claim.",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/7#issuecomment-7835361463"
+    },
+    "sources": [
+      "https://github.com/DevanshChoubey/tally-oss/tree/v1.0.2",
+      "https://github.com/DevanshChoubey/tally-oss/blob/v1.0.2/LICENSING.md",
+      "https://github.com/DevanshChoubey/tally-oss/releases/tag/v1.0.2",
+      "https://github.com/DevanshChoubey/tally-oss/actions/runs/46255150506",
+      "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/7#issuecomment-7835361463"
+    ]
   }
 ]
