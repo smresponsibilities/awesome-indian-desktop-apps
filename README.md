@@ -9,6 +9,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 ## Productivity
 
 - [Invoiso](https://github.com/Anooppandikashala/invoiso) — Offline-first Flutter desktop invoicing and billing app for small businesses, with local SQLite storage, GST fields, UPI QR payments, inventory and PDF reports. [Evidence](https://github.com/Anooppandikashala).
+- [Ledgerly](https://github.com/DevanshChoubey/tally-oss) — Local-first Rust desktop accounting app for Indian small businesses, with GST reports, bank reconciliation and Tally XML import. [Evidence](https://github.com/DevanshChoubey).
 
 ## Multimedia
 
