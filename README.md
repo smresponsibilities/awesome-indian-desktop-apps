@@ -14,6 +14,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
+## Communication
+
+- [Cinny Desktop](https://github.com/cinnyapp/cinny-desktop) — Matrix messaging desktop client for Windows, macOS and Linux, built with Tauri. [Evidence](https://github.com/ajbura).
+
 ## Contribute
 
 Read [contribution guidelines](contributing.md), [inclusion criteria](docs/inclusion-criteria.md) and [research methodology](docs/research-methodology.md).
