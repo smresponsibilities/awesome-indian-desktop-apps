@@ -65,5 +65,40 @@
       "https://github.com/Anooppandikashala",
       "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/8#issuecomment-7770278700"
     ]
+  },
+  {
+    "name": "Cinny Desktop",
+    "category": "Communication",
+    "url": "https://github.com/cinnyapp/cinny-desktop",
+    "primary_source": "https://github.com/cinnyapp/cinny-desktop",
+    "affiliation_source": "https://github.com/ajbura",
+    "affiliation_evidence": "Creator Ajay Bura's public profile identifies India; he accepted the listing in issue #37.",
+    "description": "Matrix messaging desktop client for Windows, macOS and Linux, built with Tauri.",
+    "verified_on": "2026-12-22",
+    "status": "documented",
+    "metadata": {
+      "license": "AGPL-3.0-only",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "application_type": "Tauri desktop application",
+      "distribution": [
+        "https://github.com/cinnyapp/cinny-desktop/releases",
+        "https://flathub.org/apps/details/in.cinny.Cinny"
+      ],
+      "install": "Download the installer for your platform from GitHub releases; releases are signed with an Ed25519 public key (verification instructions in the README).",
+      "release": "v5.0.3",
+      "release_date": "Not independently verified",
+      "binary_test": "not executed; release signatures not independently verified",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/37#issuecomment-7913610509"
+    },
+    "sources": [
+      "https://github.com/cinnyapp/cinny-desktop",
+      "https://github.com/cinnyapp/cinny-desktop/releases",
+      "https://github.com/ajbura",
+      "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/37#issuecomment-7913610509"
+    ]
   }
 ]
