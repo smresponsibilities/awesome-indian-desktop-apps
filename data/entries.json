@@ -65,5 +65,37 @@
       "https://github.com/Anooppandikashala",
       "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/8#issuecomment-7770278700"
     ]
+  },
+  {
+    "name": "Infinite",
+    "category": "Multimedia",
+    "url": "https://github.com/n1m21n/Infinite",
+    "primary_source": "https://github.com/n1m21n/Infinite",
+    "affiliation_source": "https://github.com/n1m21n/Infinite",
+    "affiliation_evidence": "India affiliation not independently established; hold merge until independent evidence is provided.",
+    "description": "Open-source node-based audiovisual desktop workstation for live visuals, music production and interactive art.",
+    "verified_on": "2026-12-24",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT (project README; LICENSE file requires independent confirmation)",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "application_type": "C++ node-based audiovisual desktop workstation",
+      "distribution": [
+        "https://github.com/n1m21n/Infinite/releases"
+      ],
+      "install": "Official releases offer platform downloads; binaries not installed or independently tested.",
+      "release": "2.0 described in README; release artifact/version not independently reconciled",
+      "release_date": "Not independently verified",
+      "binary_test": "not executed; release signatures not independently verified",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/35"
+    },
+    "sources": [
+      "https://github.com/n1m21n/Infinite",
+      "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/35"
+    ]
   }
 ]
