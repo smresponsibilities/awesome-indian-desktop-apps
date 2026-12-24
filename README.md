@@ -12,6 +12,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Multimedia
 
+- [Infinite](https://github.com/n1m21n/Infinite) — Open-source node-based audiovisual desktop workstation for live visuals, music production and interactive art. [Evidence](https://github.com/n1m21n/Infinite).
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
 ## Contribute
