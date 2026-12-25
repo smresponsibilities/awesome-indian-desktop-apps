@@ -6,10 +6,6 @@ Discover installable desktop software with documented platforms, distribution an
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
-## Productivity
-
-- [Invoiso](https://github.com/Anooppandikashala/invoiso) — Offline-first Flutter desktop invoicing and billing app for small businesses, with local SQLite storage, GST fields, UPI QR payments, inventory and PDF reports. [Evidence](https://github.com/Anooppandikashala).
-
 ## Multimedia
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
