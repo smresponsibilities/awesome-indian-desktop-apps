@@ -10,6 +10,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [Invoiso](https://github.com/Anooppandikashala/invoiso) — Offline-first Flutter desktop invoicing and billing app for small businesses, with local SQLite storage, GST fields, UPI QR payments, inventory and PDF reports. [Evidence](https://github.com/Anooppandikashala).
 
+## Education
+
+- [English-Malayalam Dictionary](https://github.com/syamkakarla98/english-malayalam-dictionary) — Apache-2.0 Python/Tkinter Windows dictionary using Olam data under ODbL; currently unmaintained. [Evidence](https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18).
+
 ## Multimedia
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
