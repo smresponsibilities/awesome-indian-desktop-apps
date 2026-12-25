@@ -10,6 +10,8 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
+- [Infinite](https://github.com/n1m21n/Infinite) — Local-first audiovisual workstation combining a timeline editor, music production, design tools, screen recording and local AI models. [Evidence](https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/35).
+
 ## Contribute
 
 Read [contribution guidelines](contributing.md), [inclusion criteria](docs/inclusion-criteria.md) and [research methodology](docs/research-methodology.md).
