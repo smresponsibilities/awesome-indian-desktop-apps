@@ -1,5 +1,27 @@
 [
   {
+    "name": "English-Malayalam Dictionary",
+    "category": "Education",
+    "url": "https://github.com/smc/english-malayalam-dictionary",
+    "primary_source": "https://github.com/smc/english-malayalam-dictionary",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18",
+    "affiliation_evidence": "Swathanthra Malayalam Computing project; listing accepted in issue #18.",
+    "description": "Offline English-Malayalam dictionary desktop application using Olam data (ODbL); Apache-2.0 code, currently unmaintained.",
+    "verified_on": "2026-12-25",
+    "status": "documented",
+    "metadata": {
+      "license": "Apache-2.0 (code); ODbL (Olam data)",
+      "platforms": ["Linux", "Windows"],
+      "application_type": "Desktop dictionary application",
+      "distribution": ["https://github.com/smc/english-malayalam-dictionary/releases"],
+      "install": "See upstream releases; currently unmaintained",
+      "release": "not documented",
+      "release_date": "not documented",
+      "binary_test": "not executed",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18"
+    },
+    "sources": ["https://github.com/smc/english-malayalam-dictionary", "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18"]
+  },{
     "name": "Red",
     "category": "Multimedia",
     "url": "https://github.com/keshavbhatt/red",

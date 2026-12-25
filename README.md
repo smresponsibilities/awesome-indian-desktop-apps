@@ -10,6 +10,10 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
 
+## Education
+
+- [English-Malayalam Dictionary](https://github.com/smc/english-malayalam-dictionary) — Offline English-Malayalam dictionary desktop application using Olam data (ODbL); Apache-2.0 code, currently unmaintained. [Evidence](https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18).
+
 ## Contribute
 
 Read [contribution guidelines](contributing.md), [inclusion criteria](docs/inclusion-criteria.md) and [research methodology](docs/research-methodology.md).
