@@ -1,5 +1,25 @@
 [
   {
+    "name": "Infinite",
+    "category": "Multimedia",
+    "url": "https://github.com/n1m21n/Infinite",
+    "primary_source": "https://infinitedevices.org",
+    "affiliation_source": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/35",
+    "affiliation_evidence": "Creator Naman Soni (@n1m21n) consented to listing in issue #35; Indian affiliation to be confirmed by Shivam before merge.",
+    "description": "Local-first audiovisual workstation combining a timeline editor, music production, design tools, screen recording and local AI models.",
+    "verified_on": "2026-12-25",
+    "status": "documented",
+    "metadata": {
+      "license": "MIT",
+      "platforms": ["macOS", "Windows", "Linux"],
+      "application_type": "Native desktop audiovisual workstation",
+      "distribution": ["https://github.com/n1m21n/Infinite/releases"],
+      "install": "Download from GitHub Releases",
+      "binary_test": "not executed",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/35"
+    },
+    "sources": ["https://github.com/n1m21n/Infinite", "https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/35"]
+  },{
     "name": "Red",
     "category": "Multimedia",
     "url": "https://github.com/keshavbhatt/red",
