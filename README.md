@@ -12,7 +12,7 @@ Only categories with documented entries appear below. [Research queue](data/cand
 
 ## Education
 
-- [English-Malayalam Dictionary](https://github.com/syamkakarla98/english-malayalam-dictionary) — Apache-2.0 Python/Tkinter Windows dictionary using Olam data under ODbL; currently unmaintained. [Evidence](https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18).
+- [English-Malayalam Dictionary](https://github.com/AnandhuArjunan/English-Malayalam-Dictionary) — Apache-2.0 JavaFX desktop English–Malayalam dictionary using the Olam dataset under ODbL; currently unmaintained. [Evidence](https://github.com/smresponsibilities/awesome-indian-desktop-apps/issues/18).
 
 ## Multimedia
 
