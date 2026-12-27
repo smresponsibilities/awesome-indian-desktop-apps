@@ -6,6 +6,10 @@ Discover installable desktop software with documented platforms, distribution an
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
+## Productivity
+
+- [Ledgerly](https://github.com/DevanshChoubey/tally-oss) — Local-first Rust desktop accounting app for Indian small businesses, with GST reports, bank reconciliation and Tally XML import. [Evidence](https://github.com/DevanshChoubey).
+
 ## Multimedia
 
 - [Red](https://github.com/keshavbhatt/red) — Native Qt desktop YouTube client for Linux with media-key support, TV mode and a download queue. [Evidence](https://ktechpit.com/USS/public/index.php).
